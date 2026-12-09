@@ -1,19 +1,19 @@
 # Latest database dump
 
-Checked: 2026-11-24 18:11 UTC
+Checked: 2026-12-09 21:35 UTC
 
 Latest release: https://github.com/documenting-zargari/rlb-database/releases/latest
 
 ```
-Answers              238431
+Answers              50
 Categories           3577
 CategoryEdits        1
 ImportBatches        5
 MasterPhrases        1095
-SamplePhrases        128007
+SamplePhrases        41
 Samples              475
 Sources              473
-Transcriptions       1158
-Translations         1095
+Transcriptions       32
+Translations         15
 Views                174
 ```
