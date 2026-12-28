@@ -1,6 +1,6 @@
 # Latest database dump
 
-Checked: 2026-12-27 13:52 UTC
+Checked: 2026-12-28 17:10 UTC
 
 Latest release: https://github.com/documenting-zargari/rlb-database/releases/latest
 
